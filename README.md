@@ -194,9 +194,9 @@ mysql -h $RDS_ENDPOINT -u admin -p$DB_PASSWORD thPatientsDB
 ### Security Groups
 
 **EC2 Security Group (th-EC2-SG):**
-- Inbound: SSH (port 22) from any IPv4
-- Inbound: HTTP (port 80) from any IPv4
-- Outbound: All traffic allowed
+- Inbound: SSH (port 22) from any to a specific IP address
+- Inbound: HTTP (port 80) from any to a specific IP address
+- Outbound: All traffic allowed to specific traffic allowed
 
 **RDS Security Group (th-RDS-SG):**
 - Inbound: MySQL (port 3306) from EC2 Security Group only
@@ -334,7 +334,7 @@ Your deployment is successful when:
 5. Submit a pull request
 
 **Project Status:** ✅ Production Ready  
-**Last Updated:** December 2024  
+**Last Updated:** December 2025
 **Maintainer:** Cloud Engineering Team
 
 **Remember:** Always run `npx cdk destroy` after testing to avoid unnecessary AWS charges!
